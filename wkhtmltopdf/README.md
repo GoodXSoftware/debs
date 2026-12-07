@@ -48,6 +48,13 @@ apt-get install -y --no-install-recommends \
 - It renders without an X server, so `xvfb-run` is not needed.
 - Fonts are not a dependency: install the same font packages wherever output must match.
 
+## Known users
+
+Both install the packages in their `Dockerfile`, pinned to a commit of this repository:
+
+- [`GoodXSoftware/goodxweb`](https://github.com/GoodXSoftware/goodxweb)
+- [`GoodXSoftware/db_schema`](https://github.com/GoodXSoftware/db_schema)
+
 ## Rebuild
 
 ```sh
